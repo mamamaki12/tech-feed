@@ -1,1 +1,1 @@
-{"name":"tech-feed-reader","private":true,"type":"module","scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"devDependencies":{"wrangler":"^4.153.0"}}
+{"name":"tech-feed-reader","private":true,"type":"module","scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"devDependencies":{"wrangler":"^4.153.0"},"engines":{"node":">=24"}}
