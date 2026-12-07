@@ -22,7 +22,7 @@ jobs:
       - if: env.CLOUDFLARE_API_TOKEN == ''
         run: echo 'CLOUDFLARE_API_TOKEN が未設定のため公開をスキップしました'
       - if: env.CLOUDFLARE_API_TOKEN != ''
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - if: env.CLOUDFLARE_API_TOKEN != ''
         uses: actions/setup-node@v4
         with:
