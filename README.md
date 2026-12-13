@@ -89,3 +89,7 @@ RSS公開は無制限の再利用許可を意味しません。公開運用時�
 - `index.html` の `<script>` を書き換えたら、CSP の `script-src` のハッシュも書き換えます（`npm test` が正しい値を表示します）。`onclick="…"` のような属性は CSP で止まるので使いません
 - CSP は本文の取り出し（DOMParser）にも効きます。`base-uri` を `'self'` にすると記事内のリンク・画像のURLがアプリ側になり、`style-src` から `'unsafe-inline'` を外すと隠れた部分（`display:none`）を見分けられなくなるので、どちらもしません
 - `test/browser.test.mjs` は Playwright がある環境でだけブラウザで確かめます（記事収集の Actions では飛ばします）
+
+## 利用について
+
+無断転載・再配布不可。
